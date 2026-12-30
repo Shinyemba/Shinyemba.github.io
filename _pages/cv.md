@@ -42,7 +42,7 @@ Work experience
 
 Awards
 ======
-* **2025:** Gwynne-Vaughan Prize Medal 2024/25, Birkbeck, University of London
+* **2025:** Gwynne-Vaughan Prize Medal 2024/25, awarded to doctoral researchers who have made the most notable contributions to their fields during their studies at Birkbeck, University of London, United Kingdom
 * **2022:** Mark James Studentship for PhD study, Birkbeck, University of London
 * **2022:** Scholarship (£1,500) for the OPHI ExEd Leaders Programme, University of Oxford
 * **2017:** Best Postgraduate Student Presenter, 5th Science Research Conference, University of Namibia
