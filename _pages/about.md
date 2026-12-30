@@ -23,4 +23,4 @@ Research interests
 Recent news
 ======
 * **2026:** Completed PhD in Geography (Spatial Statistics), Birkbeck, University of London.
-* **2025:** Awarded the 2024/25 Gwynne-Vaughan Prize Medal, awarded to doctoral researchers who have made the most notable contributions to their fields during their studies at Birkbeck, University of London, United Kingdom.
+* **2025:** Awarded the 2024/25 Gwynne-Vaughan Medal, awarded to doctoral researchers who have made the most notable contributions to their fields during their studies at Birkbeck, University of London, United Kingdom.
